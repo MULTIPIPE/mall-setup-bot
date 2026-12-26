@@ -1,8 +1,8 @@
 {
-  "version": "0.1.6",
-  "url": "https://raw.githubusercontent.com/MULTIPIPE/mall-setup-bot/main/dist/app-0.1.6.zip",
-  "sha256": "33f02451443e975984989b193058133c10c02095c0841f0aa47abda4e1613d3b",
-  "size": 86212,
+  "version": "0.1.7",
+  "url": "https://raw.githubusercontent.com/MULTIPIPE/mall-setup-bot/main/dist/app-0.1.7.zip",
+  "sha256": "69b018b47c30b4b2fbc7041bd32430952594c070f2ceb0a91f5928831e1071a5",
+  "size": 88055,
   "min_runtime": 1,
-  "built": "2026-12-26 17:50"
+  "built": "2026-12-26 17:56"
 }
